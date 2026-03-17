@@ -1,0 +1,84 @@
+img {
+  width: 250px;
+  margin-top: 15px;
+  border-style: groove;
+  border-color: black;
+  border-width: 8px;
+}
+body {
+  background-image: linear-gradient(
+    to left,
+    #f7374f,
+    #88304e,
+    #522546,
+    #2c2c2c
+  );
+}
+
+p {
+  color: azure;
+}
+li {
+  color: azure;
+  list-style-type: square;
+  font-family: "SN Pro", sans-serif;
+}
+h1 {
+  color: azure;
+  animation: patch 10s infinite;
+}
+li {
+  font-size: 25px;
+  font-weight: bold;
+  font-family: "SN Pro", sans-serif;
+}
+p {
+  font-family: "Roboto Condensed", sans-serif;
+  font-size: 18px;
+  font-style: italic;
+  line-height: 29px;
+}
+.wom {
+  background-color: #fc2a42;
+  padding: 5px;
+  border: solid black 5px;
+  margin: 20px;
+  text-align: center;
+  display: flex;
+  justify-content: end;
+  transition-property: background-color;
+  transition-duration: 1s;
+  transition-delay: 0.1s;
+}
+.wom a {
+  color: black;
+  text-decoration: none;
+  font-style: italic;
+  font-size: 25px;
+  font-family: "Playpen Sans Thai", cursive;
+}
+.man {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+.wom:hover {
+  background-color: hsl(353, 98%, 48%);
+}
+@keyframes patch {
+  20% {
+    color: lightgoldenrodyellow;
+  }
+  40% {
+    color: lightcyan;
+  }
+  60% {
+    color: lightblue;
+  }
+  80% {
+    color: lightslategray;
+  }
+  100% {
+    color: lightsteelblue;
+  }
+}

@@ -1,0 +1,57 @@
+p {
+  color: white;
+}
+head {
+  color: white;
+}
+img {
+  width: 200px;
+  border-style: dotted;
+  margin-right: 20px;
+}
+p {
+  font-family: "Roboto Condensed", sans-serif;
+  font-size: 18px;
+  font-style: italic;
+  line-height: 29px;
+}
+h2 {
+  font-size: 25px;
+  font-weight: bold;
+  font-family: "SN Pro", sans-serif;
+}
+body {
+  background-image: linear-gradient(
+    to right,
+    #f7374f,
+    #88304e,
+    #522546,
+    #2c2c2c
+  );
+  padding: 10px;
+}
+.me {
+  border-style: ridge;
+  border-width: 10px;
+  border-color: black;
+}
+.for {
+  background-color: #44064f;
+  padding: 5px;
+  border: solid black 5px;
+  margin: 20px;
+  text-align: center;
+  display: flex;
+  justify-content: end;
+
+}
+.for a {color: black;
+  text-decoration: none;
+  font-style: italic;
+  font-size: 25px;
+  font-family: "Playpen Sans Thai", cursive;}
+  
+  .header
+   {display: flex;
+  justify-content: flex-end;
+  align-items: center;}

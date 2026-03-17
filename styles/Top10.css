@@ -1,0 +1,45 @@
+body {
+  background-image: linear-gradient(
+    to right,
+    #fcf5ee,
+    #ffc4c4,
+    #ee6983,
+    #850e35
+  );
+}
+
+li {
+  color: black;
+}
+p {
+  color: black;
+  font-family: "Playwrite NZ Basic", cursive;
+  font-size: 19px;
+}
+li {
+  font-family: "Playwrite NZ Basic", cursive;
+  font-size: 25px;
+  font-weight: bold;
+}
+h1 {
+  font-family: "Playwrite NZ Basic", cursive;
+}
+.but {
+  background-color: #940e3a;
+  padding: 5px;
+  border: solid black 5px;
+  margin: 20px;
+  text-align: center;
+  display: flex;
+  justify-content: end;
+}
+.but a {
+  color: black;
+  text-decoration: none;
+  font-style: italic;
+  font-size: 25px;
+  font-family: "Playpen Sans Thai", cursive;
+}
+.hd {display: flex;
+  justify-content: flex-end;
+  align-items: center;}
